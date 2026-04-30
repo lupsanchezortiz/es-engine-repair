@@ -1,0 +1,26 @@
+---
+description: Product starter kit safety and quality rules
+alwaysApply: true
+---
+
+# Product Rules
+
+This repository is a sellable React + Supabase web application.
+
+Before structural, routing, data-layer, or schema changes, review:
+
+- `docs/START_HERE.md`
+- `docs/PRODUCT_OVERVIEW.md`
+- `docs/SCHEMA_REFERENCE.md`
+
+Database constraints:
+
+- `docs/SCHEMA_REFERENCE.md` overrides assumptions and guesswork.
+- Do not add undocumented tables/columns/policies.
+- If schema changes, update `docs/SCHEMA_REFERENCE.md` and `examples/` in the same change.
+
+Code constraints:
+
+- Keep naming generic and professional.
+- Prefer maintainability and beginner readability over clever abstractions.
+- Keep setup simple and documentation accurate.
